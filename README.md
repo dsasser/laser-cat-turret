@@ -11,7 +11,7 @@ A fully self-designed laser pointer turret built with Arduino, Fusion 360, and a
 - Smooth servo motion using the Arduino ServoEasing library
 - Custom 3D-printed enclosure and servo housings and brackets
 - USB-C power input with independent voltage regulation for Arduino and servos
-- Arduino Nano powered logic, MS90 servos for precise motion
+- Arduino Nano powered logic, MG995 servos for precise motion
 - Fully parameterized Fusion 360 design (box dimensions, pass-throughs, threads, servo mounts and brackets)
 - In-place programming of Arduino without the need to remove the Arduino to do so
 
@@ -22,7 +22,7 @@ A fully self-designed laser pointer turret built with Arduino, Fusion 360, and a
 - Fusion 360 (CAD, PCB design)
 - Arduino Nano + Arduino IDE
 - ServoEasing library
-- MS90 servos
+- MG995 servos
 - USB-C input + Mini MP1584EN DC-DC Buck Converter Adjustable Power Supply Module
 - 3D printing: Any 200mm+ FDM printer
 
