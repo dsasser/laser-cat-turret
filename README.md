@@ -2,7 +2,7 @@
 
 A fully self-designed laser pointer turret built with Arduino, Fusion 360, and a healthy disregard for practicality. This is a solo learning project that started with a simple idea and turned into a deep-dive into mechanical CAD, PCB design, embedded systems, and servo control.
 
-![Turret in action](images/finished_turret.jpg)
+![Turret in action](images/finished_turret.png)
 
 ---
 
